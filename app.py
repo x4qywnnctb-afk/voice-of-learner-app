@@ -381,15 +381,15 @@ try:
 
         fig_pie.update_layout(
             showlegend=True,
-            height=380,
-            margin=dict(t=10, b=10, l=10, r=10),
+            height=400,
+            margin=dict(t=20, b=80, l=20, r=20),
             paper_bgcolor='rgba(0,0,0,0)',
             plot_bgcolor='rgba(0,0,0,0)',
             font=dict(family='Poppins', color='#172B4D'),
             legend=dict(
                 orientation="h",
-                yanchor="bottom",
-                y=-0.15,
+                yanchor="top",
+                y=-0.1,
                 xanchor="center",
                 x=0.5
             )
